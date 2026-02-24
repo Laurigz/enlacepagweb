@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ENLACE - Servicios Digitales</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Playfair+Display:ital,wght@0,700;0,900;1,700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        "cream": "#f7f3ee",
+                        "ink": "#2a2420",
+                        "terracotta": "#d4845a",
+                        "sage": "#6b9e8f",
+                        "sage-light": "#e8efed",
+                        "terracotta-light": "#f9f1ee",
+                    },
+                    fontFamily: {
+                        "display": ["Playfair Display", "serif"],
+                        "sans": ["Inter", "sans-serif"],
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "2xl": "1rem",
+                        "full": "9999px"
+                    }
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        @layer base {
+            body {
+                @apply bg-cream text-ink;
+            }
+        }
+        .organic-shadow {
+            box-shadow: 0 10px 30px -5px rgba(42, 36, 32, 0.05);
+        }
+        .infinite-scroll {
+            animation: scroll 30s linear infinite;
+        }
+        @keyframes scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        .mask-gradient-x {
+            mask-image: linear-gradient(to right, transparent, black 15%, black 85%, transparent);
+        }
+        .pulse-whatsapp {
+            animation: pulse-green 2s infinite;
+        }
+        @keyframes pulse-green {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.4); }
+            70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+    </style>
+</head>
+<body class="font-sans antialiased overflow-x-hidden">
+<nav class="fixed top-0 left-0 w-full z-50 transition-all duration-300 bg-cream/80 backdrop-blur-md border-b border-ink/5">
+<div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="size-9 bg-terracotta rounded-lg flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-[22px]">hub</span>
+</div>
+<h1 class="text-ink text-xl font-bold tracking-tight font-display italic">ENLACE</h1>
+</div>
+<div class="hidden md:flex items-center gap-10">
+<a class="text-sm font-medium text-ink/70 hover:text-terracotta transition-colors" href="#">Inicio</a>
+<a class="text-sm font-medium text-terracotta" href="#">Servicios</a>
+<a class="text-sm font-medium text-ink/70 hover:text-terracotta transition-colors" href="#">Nosotros</a>
+<a class="text-sm font-medium text-ink/70 hover:text-terracotta transition-colors" href="#">Precios</a>
+<a class="text-sm font-medium text-ink/70 hover:text-terracotta transition-colors" href="#">Contacto</a>
+</div>
+<div class="flex items-center gap-4">
+<a class="hidden sm:flex items-center justify-center h-11 px-7 rounded-full bg-ink text-cream text-sm font-bold hover:bg-terracotta transition-all transform hover:-translate-y-0.5" href="#">
+                    Agendar Consulta
+                </a>
+<button class="md:hidden text-ink">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</nav>
+<section class="relative pt-32 pb-20 md:pt-48 md:pb-32 overflow-hidden">
+<div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center relative z-10">
+<div class="flex flex-col gap-8 max-w-xl">
+<div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-sage-light border border-sage/20 w-fit">
+<span class="w-2 h-2 rounded-full bg-sage animate-pulse"></span>
+<span class="text-[11px] font-bold text-sage tracking-widest uppercase">Estética &amp; Resultados</span>
+</div>
+<h1 class="text-5xl sm:text-6xl md:text-7xl font-bold text-ink leading-[1.05] tracking-tight font-display">
+                    Digitalización con esencia <span class="italic text-terracotta">orgánica</span>.
+                </h1>
+<p class="text-lg text-ink/70 leading-relaxed max-w-lg">
+                    Elevamos la presencia de tu marca física al ecosistema digital. Estrategias diseñadas para el crecimiento sostenible y la conexión humana.
+                </p>
+<div class="flex flex-wrap gap-4 pt-2">
+<a class="flex items-center justify-center h-14 px-10 rounded-full bg-terracotta text-white font-bold shadow-lg shadow-terracotta/20 hover:bg-ink transition-all transform hover:-translate-y-1" href="#">
+                        Empezar Transformación
+                    </a>
+<a class="flex items-center justify-center h-14 px-10 rounded-full border border-ink/10 hover:border-ink/40 text-ink/80 font-semibold transition-all hover:bg-white/50" href="#servicios">
+                        Explorar Pilares
+                    </a>
+</div>
+</div>
+<div class="relative w-full flex items-center justify-center">
+<div class="relative w-full max-w-md bg-white rounded-2xl p-8 organic-shadow border border-ink/5 overflow-hidden">
+<div class="absolute top-0 right-0 p-8 opacity-10">
+<span class="material-symbols-outlined text-9xl text-sage">eco</span>
+</div>
+<div class="relative z-10">
+<div class="mb-10">
+<p class="text-sm font-bold text-sage uppercase tracking-widest mb-2">Impacto Digital</p>
+<h4 class="text-3xl font-display italic text-ink">Crecimiento Real</h4>
+</div>
+<div class="space-y-6">
+<div class="flex items-center justify-between group">
+<div class="flex items-center gap-4">
+<div class="size-12 rounded-xl bg-terracotta-light flex items-center justify-center text-terracotta">
+<span class="material-symbols-outlined">trending_up</span>
+</div>
+<div>
+<p class="text-xs font-semibold text-ink/50 uppercase">Ventas Online</p>
+<p class="text-xl font-bold text-ink">+145% anual</p>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="size-12 rounded-xl bg-sage-light flex items-center justify-center text-sage">
+<span class="material-symbols-outlined">verified_user</span>
+</div>
+<div>
+<p class="text-xs font-semibold text-ink/50 uppercase">Retención</p>
+<p class="text-xl font-bold text-ink">89% Clientes</p>
+</div>
+</div>
+</div>
+<div class="h-px bg-ink/5 my-4"></div>
+<div class="bg-cream/50 p-4 rounded-xl">
+<p class="text-sm italic text-ink/70">"La transición digital fue fluida y respetó la identidad de nuestra tienda física."</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<div class="bg-white border-y border-ink/5">
+<div class="max-w-7xl mx-auto px-6 py-14">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-12 text-center">
+<div class="flex flex-col gap-2">
+<p class="text-4xl font-display text-terracotta font-bold tracking-tight">2.5M+</p>
+<p class="text-[10px] font-bold text-ink/40 uppercase tracking-[0.2em]">Facturado en Red</p>
+</div>
+<div class="flex flex-col gap-2">
+<p class="text-4xl font-display text-sage font-bold tracking-tight">150+</p>
+<p class="text-[10px] font-bold text-ink/40 uppercase tracking-[0.2em]">Negocios Vitales</p>
+</div>
+<div class="flex flex-col gap-2">
+<p class="text-4xl font-display text-ink font-bold tracking-tight">4.9/5</p>
+<p class="text-[10px] font-bold text-ink/40 uppercase tracking-[0.2em]">Puntaje Orgánico</p>
+</div>
+<div class="flex flex-col gap-2">
+<p class="text-4xl font-display text-terracotta font-bold tracking-tight">24/7</p>
+<p class="text-[10px] font-bold text-ink/40 uppercase tracking-[0.2em]">Acompañamiento</p>
+</div>
+</div>
+</div>
+</div>
+<div class="py-16 overflow-hidden relative">
+<div class="max-w-7xl mx-auto px-6 mb-10 text-center">
+<p class="text-xs font-bold text-ink/40 uppercase tracking-widest">Ecosistema de Integraciones de Alto Nivel</p>
+</div>
+<div class="relative w-full flex overflow-hidden mask-gradient-x">
+<div class="flex animate-scroll whitespace-nowrap gap-20 px-8 infinite-scroll">
+<span class="text-lg font-bold text-ink/60 flex items-center gap-3 grayscale hover:grayscale-0 transition-all opacity-70"><span class="material-symbols-outlined text-sage">shopping_bag</span> Shopify</span>
+<span class="text-lg font-bold text-ink/60 flex items-center gap-3 grayscale hover:grayscale-0 transition-all opacity-70"><span class="material-symbols-outlined text-terracotta">storefront</span> MercadoLibre</span>
+<span class="text-lg font-bold text-ink/60 flex items-center gap-3 grayscale hover:grayscale-0 transition-all opacity-70"><span class="material-symbols-outlined text-sage">chat</span> WhatsApp Business</span>
+<span class="text-lg font-bold text-ink/60 flex items-center gap-3 grayscale hover:grayscale-0 transition-all opacity-70"><span class="material-symbols-outlined text-terracotta">map</span> Google Maps</span>
+<span class="text-lg font-bold text-ink/60 flex items-center gap-3 grayscale hover:grayscale-0 transition-all opacity-70"><span class="material-symbols-outlined text-sage">payments</span> Stripe</span>
+<span class="text-lg font-bold text-ink/60 flex items-center gap-3 grayscale hover:grayscale-0 transition-all opacity-70"><span class="material-symbols-outlined text-terracotta">local_shipping</span> Andreani</span>
+<span class="text-lg font-bold text-ink/60 flex items-center gap-3 grayscale hover:grayscale-0 transition-all opacity-70"><span class="material-symbols-outlined text-sage">shopping_bag</span> Shopify</span>
+<span class="text-lg font-bold text-ink/60 flex items-center gap-3 grayscale hover:grayscale-0 transition-all opacity-70"><span class="material-symbols-outlined text-terracotta">storefront</span> MercadoLibre</span>
+<span class="text-lg font-bold text-ink/60 flex items-center gap-3 grayscale hover:grayscale-0 transition-all opacity-70"><span class="material-symbols-outlined text-sage">chat</span> WhatsApp Business</span>
+<span class="text-lg font-bold text-ink/60 flex items-center gap-3 grayscale hover:grayscale-0 transition-all opacity-70"><span class="material-symbols-outlined text-terracotta">map</span> Google Maps</span>
+<span class="text-lg font-bold text-ink/60 flex items-center gap-3 grayscale hover:grayscale-0 transition-all opacity-70"><span class="material-symbols-outlined text-sage">payments</span> Stripe</span>
+<span class="text-lg font-bold text-ink/60 flex items-center gap-3 grayscale hover:grayscale-0 transition-all opacity-70"><span class="material-symbols-outlined text-terracotta">local_shipping</span> Andreani</span>
+</div>
+</div>
+</div>
+<section class="py-24 relative" id="servicios">
+<div class="max-w-7xl mx-auto px-6">
+<div class="mb-20 text-center max-w-2xl mx-auto">
+<h2 class="text-4xl md:text-5xl font-bold text-ink mb-6 font-display italic">Nuestros Pilares de Evolución</h2>
+<div class="w-16 h-1 bg-terracotta mx-auto mb-6"></div>
+<p class="text-ink/60 text-lg">Unificamos la experiencia física con la eficiencia digital a través de cuatro dimensiones fundamentales.</p>
+</div>
+<div class="grid md:grid-cols-2 gap-8">
+<div class="group bg-white p-10 rounded-2xl organic-shadow border border-ink/5 hover:border-terracotta/20 transition-all duration-500">
+<div class="flex justify-between items-start mb-10">
+<div class="size-16 rounded-2xl bg-terracotta-light flex items-center justify-center text-terracotta group-hover:bg-terracotta group-hover:text-white transition-all duration-300">
+<span class="material-symbols-outlined text-4xl">psychology</span>
+</div>
+<span class="text-6xl font-display font-bold text-ink/5">01</span>
+</div>
+<h3 class="text-3xl font-display font-bold text-ink mb-4">Arquitectura Web IA</h3>
+<p class="text-ink/60 leading-relaxed text-lg mb-6">Desarrollamos interfaces que no solo cargan rápido, sino que conversan con tus clientes. Integramos IA para guiar la compra y resolver dudas de forma natural.</p>
+<ul class="space-y-3">
+<li class="flex items-center gap-3 text-sm text-ink/70 font-semibold"><span class="material-symbols-outlined text-sage text-sm">check_circle</span> Chatbots de Venta Asistida</li>
+<li class="flex items-center gap-3 text-sm text-ink/70 font-semibold"><span class="material-symbols-outlined text-sage text-sm">check_circle</span> Optimización de Conversión (CRO)</li>
+</ul>
+</div>
+<div class="group bg-white p-10 rounded-2xl organic-shadow border border-ink/5 hover:border-sage/20 transition-all duration-500">
+<div class="flex justify-between items-start mb-10">
+<div class="size-16 rounded-2xl bg-sage-light flex items-center justify-center text-sage group-hover:bg-sage group-hover:text-white transition-all duration-300">
+<span class="material-symbols-outlined text-4xl">inventory_2</span>
+</div>
+<span class="text-6xl font-display font-bold text-ink/5">02</span>
+</div>
+<h3 class="text-3xl font-display font-bold text-ink mb-4">Stock Inteligente</h3>
+<p class="text-ink/60 leading-relaxed text-lg mb-6">El inventario es el corazón de tu tienda. Sincronizamos cada unidad vendida en mostrador con tu web y MercadoLibre en microsegundos.</p>
+<ul class="space-y-3">
+<li class="flex items-center gap-3 text-sm text-ink/70 font-semibold"><span class="material-symbols-outlined text-terracotta text-sm">check_circle</span> Sincronización Multi-canal</li>
+<li class="flex items-center gap-3 text-sm text-ink/70 font-semibold"><span class="material-symbols-outlined text-terracotta text-sm">check_circle</span> Alertas de Reabastecimiento IA</li>
+</ul>
+</div>
+<div class="group bg-white p-10 rounded-2xl organic-shadow border border-ink/5 hover:border-terracotta/20 transition-all duration-500">
+<div class="flex justify-between items-start mb-10">
+<div class="size-16 rounded-2xl bg-terracotta-light flex items-center justify-center text-terracotta group-hover:bg-terracotta group-hover:text-white transition-all duration-300">
+<span class="material-symbols-outlined text-4xl">forum</span>
+</div>
+<span class="text-6xl font-display font-bold text-ink/5">03</span>
+</div>
+<h3 class="text-3xl font-display font-bold text-ink mb-4">Estrategia WhatsApp</h3>
+<p class="text-ink/60 leading-relaxed text-lg mb-6">Convertimos la app más usada en tu principal canal de facturación. Automatizamos flujos de post-venta y recuperación de carritos.</p>
+<ul class="space-y-3">
+<li class="flex items-center gap-3 text-sm text-ink/70 font-semibold"><span class="material-symbols-outlined text-sage text-sm">check_circle</span> API Oficial de Business</li>
+<li class="flex items-center gap-3 text-sm text-ink/70 font-semibold"><span class="material-symbols-outlined text-sage text-sm">check_circle</span> Automatización de Notificaciones</li>
+</ul>
+</div>
+<div class="group bg-white p-10 rounded-2xl organic-shadow border border-ink/5 hover:border-sage/20 transition-all duration-500">
+<div class="flex justify-between items-start mb-10">
+<div class="size-16 rounded-2xl bg-sage-light flex items-center justify-center text-sage group-hover:bg-sage group-hover:text-white transition-all duration-300">
+<span class="material-symbols-outlined text-4xl">pin_drop</span>
+</div>
+<span class="text-6xl font-display font-bold text-ink/5">04</span>
+</div>
+<h3 class="text-3xl font-display font-bold text-ink mb-4">Visibilidad Local</h3>
+<p class="text-ink/60 leading-relaxed text-lg mb-6">Hacemos que seas la opción número uno en Google Maps. Atraemos tráfico digital directo a la puerta de tu local físico.</p>
+<ul class="space-y-3">
+<li class="flex items-center gap-3 text-sm text-ink/70 font-semibold"><span class="material-symbols-outlined text-terracotta text-sm">check_circle</span> Gestión de Reseñas Estratégica</li>
+<li class="flex items-center gap-3 text-sm text-ink/70 font-semibold"><span class="material-symbols-outlined text-terracotta text-sm">check_circle</span> SEO Geo-Localizado</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 bg-white">
+<div class="max-w-7xl mx-auto px-6">
+<h2 class="text-4xl font-display italic text-ink mb-16 text-center">Historias de Evolución</h2>
+<div class="grid md:grid-cols-3 gap-10">
+<div class="p-8 rounded-2xl bg-cream/40 border border-ink/5 flex flex-col h-full">
+<div class="flex gap-1 text-terracotta mb-6">
+<span class="material-symbols-outlined text-[18px] fill-current">star</span>
+<span class="material-symbols-outlined text-[18px] fill-current">star</span>
+<span class="material-symbols-outlined text-[18px] fill-current">star</span>
+<span class="material-symbols-outlined text-[18px] fill-current">star</span>
+<span class="material-symbols-outlined text-[18px] fill-current">star</span>
+</div>
+<blockquote class="text-ink/80 italic text-lg leading-relaxed mb-8 flex-grow">"Lograron que mi tienda de barrio compita de igual a igual con las grandes cadenas. La integración de stock nos cambió la vida."</blockquote>
+<div class="flex items-center gap-4">
+<div class="size-12 rounded-full border-2 border-sage overflow-hidden">
+<img alt="Carlos M." class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuOpCci7s_RxshSF5Z0JFTUdC1PkkDVvRMPQVMyrqmaf-LG95mqWtjdh3c_9d7ew2SGqY3yc8e0kHikNMmUr5iOcntZdxMoStmtp_or7Bx13fkFZmTYCRt1L1Wo4Bt2QivrJrKwA4g9tIhy9L8D8i2mv3X82gF2K1twHqCRgfSk6poinjxTLP6TZynD5_b2CxC77BH3v9NM3ecnS4ZDFYASu7mFTtDmbDNneiCYNHt2URMO7c9hnNIBH5hEU1AyMGQOwdu6uHQnfw"/>
+</div>
+<div>
+<p class="text-ink font-bold text-sm font-display">Carlos Méndez</p>
+<p class="text-ink/40 text-[10px] font-bold uppercase tracking-widest">Fundador de TechStore</p>
+</div>
+</div>
+</div>
+<div class="p-8 rounded-2xl bg-cream/40 border border-ink/5 flex flex-col h-full">
+<div class="flex gap-1 text-terracotta mb-6">
+<span class="material-symbols-outlined text-[18px] fill-current">star</span>
+<span class="material-symbols-outlined text-[18px] fill-current">star</span>
+<span class="material-symbols-outlined text-[18px] fill-current">star</span>
+<span class="material-symbols-outlined text-[18px] fill-current">star</span>
+<span class="material-symbols-outlined text-[18px] fill-current">star</span>
+</div>
+<blockquote class="text-ink/80 italic text-lg leading-relaxed mb-8 flex-grow">"El sistema de WhatsApp automático no solo responde, cierra ventas mientras duermo. ENLACE entendió nuestra marca perfectamente."</blockquote>
+<div class="flex items-center gap-4">
+<div class="size-12 rounded-full border-2 border-sage overflow-hidden">
+<img alt="Sofia L." class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuALm4lQaViRoDSHpFCMQgNTSJrT_IIZciZ2d1aErN8StJoNhUIFMBxtBPyUUDFj_uBCVGV1oFy4j7-siFccjhf_7uWN_5-GXmi5eDKKZcCG4b2bqEt08jYw3RCBphF0uHhe1hzO44Uz3YS3-M8aM5s_wyYrq0fIyXhB-kx2o27NZ0zHGLsHTaLWA25P6JNbtCIBCMM9YlGerrA9fQgGlDdJryjihMqyeDyUxfd5YWRIZMov81Ab1sw9gYx19I5e8LOhPpaKIS2SxaI"/>
+</div>
+<div>
+<p class="text-ink font-bold text-sm font-display">Sofia Larralde</p>
+<p class="text-ink/40 text-[10px] font-bold uppercase tracking-widest">Directora, Moda BA</p>
+</div>
+</div>
+</div>
+<div class="p-8 rounded-2xl bg-cream/40 border border-ink/5 flex flex-col h-full">
+<div class="flex gap-1 text-terracotta mb-6">
+<span class="material-symbols-outlined text-[18px] fill-current">star</span>
+<span class="material-symbols-outlined text-[18px] fill-current">star</span>
+<span class="material-symbols-outlined text-[18px] fill-current">star</span>
+<span class="material-symbols-outlined text-[18px] fill-current">star</span>
+<span class="material-symbols-outlined text-[18px] fill-current">star</span>
+</div>
+<blockquote class="text-ink/80 italic text-lg leading-relaxed mb-8 flex-grow">"La mejor inversión que hicimos este año. Profesionalismo, diseño impecable y sobre todo, resultados medibles en pesos."</blockquote>
+<div class="flex items-center gap-4">
+<div class="size-12 rounded-full border-2 border-sage overflow-hidden">
+<img alt="Miguel R." class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAeUuuW2Wk10cw1K7Ks4Pg4l_TwJgaC36ykK0GC2dUuyJRO7AOogEcyKR6vgQ4Xkq7Nt9nmnyIDSpqbk5Wl4aiOYD7K0pBrPJfPEi2UjA-0SrmXx5p4V0dh1vmcM1CBGe_wLtcNLIR6ga28nNw_oRTAtXZYS7O7cStJlPMReZOPZ2Kt4GmrtELiZtY_CNwQdDv724rvskuXcMrXaGtE9PdPInwRSF4DqJdKYR3H5Wu4c1OqSBRJ0CKyJRwPrpDR2YIH9cbSGhz5fHI"/>
+</div>
+<div>
+<p class="text-ink font-bold text-sm font-display">Miguel Ruiz</p>
+<p class="text-ink/40 text-[10px] font-bold uppercase tracking-widest">CEO, ElectroHogar</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 px-6">
+<div class="max-w-5xl mx-auto relative rounded-3xl overflow-hidden bg-ink text-cream p-12 md:p-20 text-center">
+<div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(circle at 2px 2px, #f7f3ee 1px, transparent 0); background-size: 32px 32px;"></div>
+<div class="relative z-10">
+<h2 class="text-4xl md:text-6xl font-display italic mb-8">¿Tu negocio está listo para florecer?</h2>
+<p class="text-cream/70 text-lg md:text-xl mb-12 max-w-2xl mx-auto">
+                    Agenda hoy una auditoría de digitalización sin costo. Analizamos tu presencia actual y diseñamos tu hoja de ruta hacia el crecimiento.
+                </p>
+<div class="flex flex-col sm:flex-row justify-center gap-5">
+<button class="bg-terracotta text-white px-10 py-5 rounded-full font-bold text-lg hover:bg-white hover:text-ink transition-all duration-300">
+                        Agendar Auditoría Gratuita
+                    </button>
+<button class="border border-cream/20 text-cream px-10 py-5 rounded-full font-bold text-lg hover:bg-cream/10 transition-all duration-300">
+                        Hablar con un Especialista
+                    </button>
+</div>
+</div>
+</div>
+</section>
+<footer class="bg-white border-t border-ink/5 pt-20 pb-10">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-16 mb-20">
+<div class="col-span-1">
+<div class="flex items-center gap-3 mb-8">
+<div class="size-8 bg-terracotta rounded flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-[18px]">hub</span>
+</div>
+<span class="text-ink text-xl font-bold font-display italic">ENLACE</span>
+</div>
+<p class="text-ink/50 text-sm leading-relaxed mb-8">
+                        Elevamos comercios locales con la sofisticación de las grandes marcas. Digitalización con alma y tecnología de vanguardia.
+                    </p>
+<div class="flex gap-4">
+<a class="size-10 rounded-full border border-ink/10 flex items-center justify-center text-ink/60 hover:text-terracotta transition-colors" href="#"><span class="material-symbols-outlined text-lg">public</span></a>
+<a class="size-10 rounded-full border border-ink/10 flex items-center justify-center text-ink/60 hover:text-terracotta transition-colors" href="#"><span class="material-symbols-outlined text-lg">alternate_email</span></a>
+</div>
+</div>
+<div>
+<h4 class="text-ink font-bold font-display text-lg mb-8">Soluciones</h4>
+<ul class="flex flex-col gap-4 text-sm text-ink/60">
+<li><a class="hover:text-terracotta transition-colors" href="#">Diseño Web &amp; IA</a></li>
+<li><a class="hover:text-terracotta transition-colors" href="#">Sincronización Stock</a></li>
+<li><a class="hover:text-terracotta transition-colors" href="#">WhatsApp Business</a></li>
+<li><a class="hover:text-terracotta transition-colors" href="#">Posicionamiento Local</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-ink font-bold font-display text-lg mb-8">Nosotros</h4>
+<ul class="flex flex-col gap-4 text-sm text-ink/60">
+<li><a class="hover:text-terracotta transition-colors" href="#">Misión Orgánica</a></li>
+<li><a class="hover:text-terracotta transition-colors" href="#">Casos de Éxito</a></li>
+<li><a class="hover:text-terracotta transition-colors" href="#">Cultura Enlace</a></li>
+<li><a class="hover:text-terracotta transition-colors" href="#">Recursos</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-ink font-bold font-display text-lg mb-8">Ubicación</h4>
+<ul class="flex flex-col gap-4 text-sm text-ink/60">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-sage mt-0.5">mail</span> hola@enlace.com.ar
+                        </li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-sage mt-0.5">location_on</span> Buenos Aires, Argentina
+                        </li>
+</ul>
+</div>
+</div>
+<div class="border-t border-ink/5 pt-10 flex flex-col md:flex-row justify-between items-center gap-6">
+<p class="text-xs text-ink/40 font-semibold tracking-widest uppercase">© 2024 ENLACE. Elevando lo físico a lo digital.</p>
+<div class="flex gap-10">
+<a class="text-xs text-ink/40 hover:text-ink font-bold uppercase tracking-widest" href="#">Privacidad</a>
+<a class="text-xs text-ink/40 hover:text-ink font-bold uppercase tracking-widest" href="#">Legal</a>
+</div>
+</div>
+</div>
+</footer>
+<a aria-label="Contactar por WhatsApp" class="fixed bottom-8 right-8 z-50 flex items-center justify-center w-16 h-16 bg-[#25d366] rounded-full text-white pulse-whatsapp hover:scale-110 transition-transform shadow-2xl" href="#">
+<svg class="w-9 h-9 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.008-.57-.008-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"></path>
+</svg>
+</a>
+
+</body></html>
